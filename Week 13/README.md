@@ -4,7 +4,7 @@
 - Luke M: Task 1, 
     - Task 1 Video: 
 
-- Jackson B: Task 2, Randomized Medkit (RandomMedikit.cs)
+- Jackson B: Task 2, Randomized health pack (HealthPack.cs, HealthPackSpawner.cs)
     - Task 2 Video: 
 
 - Kathryn P: Task 3,
