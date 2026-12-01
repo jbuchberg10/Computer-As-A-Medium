@@ -5,7 +5,7 @@
     - Task 1 Video: 
 
 - Jackson B: Task 2, Randomized health pack (HealthPack.cs, HealthPackSpawner.cs)
-    - Task 2 Video: 
+    - Task 2 Video: https://youtu.be/0snAgd7xZUc
 
 - Kathryn P: Task 3,
     - Task 3 Video:
