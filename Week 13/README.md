@@ -8,4 +8,4 @@
     - Task 2 Video: https://youtu.be/0snAgd7xZUc
 
 - Kathryn P: Task 3,
-    - Task 3 Video:
+    - Task 3 Video: https://youtu.be/91j2QQM4zAw
