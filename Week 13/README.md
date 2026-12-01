@@ -1,8 +1,8 @@
 # Computer As A Medium
 # Week 13
 
-- Luke M: Task 1, 
-    - Task 1 Video: 
+- Luke M: Task 1, Safezone (SafeZone.cs)
+    - Task 1 Video: https://www.youtube.com/watch?v=rjNPgOE9AJ0
 
 - Jackson B: Task 2, Randomized health pack (HealthPack.cs, HealthPackSpawner.cs)
     - Task 2 Video: https://youtu.be/0snAgd7xZUc
